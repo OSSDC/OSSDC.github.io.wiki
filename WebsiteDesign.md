@@ -1,7 +1,7 @@
 #Website design document
 
    * [Website design document](#website-design-document)
-      * [Design/templates ideas for splash page](#design-templates-ideas)
+      * [Design/templates ideas for splash page](#designtemplates-ideas-for-splash-page)
       * [Categories](#categories)
 
 ##Design/templates ideas for splash page
