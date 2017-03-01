@@ -14,7 +14,7 @@
 
 * SDC components row
 
- * Perception
+ * Perception & Sensing
  * Mapping & Localization
  * Planning
  * Control
