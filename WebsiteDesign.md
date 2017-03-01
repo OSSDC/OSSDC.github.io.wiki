@@ -1,5 +1,9 @@
 #Website design document
 
+   * [Website design document](#website-design-document)
+      * [Design templates ideas](#design-templates-ideas)
+      * [Categories](#categories)
+
 ##Design templates ideas
 
 * ![](http://thedesignblitz.com/wp-content/uploads/2014/01/best-web-design-trends-2014.jpg)
