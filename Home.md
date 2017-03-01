@@ -1,3 +1,3 @@
 Welcome to the OSSDC.github.io wiki!
 
-[[Web site design|WebSiteDesign]]
+[[Website Design Document|WebSiteDesign]]
